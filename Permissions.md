@@ -20,7 +20,6 @@ See the [Default Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Comma
 ***
 ### Punishments Permissions:
 * **nkc.mute** - Allows to use mute command.
-* **nkc.tempmute** - Allows to use tempmute command.
 * **nkc.unmute** - Allows to use unmute command.
 * **nkc.kick** - Allows to use kick command.
 * **nkc.ban** - Allows to use ban command.
