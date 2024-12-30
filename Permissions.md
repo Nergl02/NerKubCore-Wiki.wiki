@@ -1,11 +1,17 @@
+### Default Permissions:
+See the [Default Commands]() section to view all the commands players have by default.
+* **nkc.default** - This permission grants access to all basic player commands, such as /tpaccept, /tpdeny, /nkchelp, /bal, /pay, /report, etc.
+***
 ### Admin Permissions:
 * **nkc.admin.bypass.[command]** - bypass all specified commands.
 * **nkc.admin** have access to all permissions below.
 ***
 ### Utility Permissions
 * **nkc.heal** - Allows to use heal command.
+* **nkc.heal.other** - Allows to heal other players.
 * **nkc.feed** - Allows to use feed command.
-* ***nkc.vanish** - Allows to use vanish command.
+* **nkc.feed.other** - Allows to feed other players.
+* **nkc.vanish** - Allows to use vanish command.
 * **nkc.invsee** - Allows to use invsee command.
 ***
 ### Economy Permissions:
@@ -23,7 +29,7 @@
 ***
 ### Teleport Permissions
 * **nkc.tp** - Allows use tp command.
-* **nkc.tp.other** - Allows to teleport to other players.
+* **nkc.tp.other** - Allows to teleport players to other players.
 * **nkc.tphere** - Allows to use tphere command.
 * **nkc.tpall** - Allows to use tpall command.
 ***
