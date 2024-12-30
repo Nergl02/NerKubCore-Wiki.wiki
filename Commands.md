@@ -3,3 +3,6 @@ Players will have access to all these commands with the **nkc.default** permissi
 * **/nkchelp** - Displays a list of all available commands.
 * **/report [player] [reason]** - Using this command, you can report a player.
 * **/bal** - Displays your current account balance.
+* **/tpaccept** - Accepts a teleport request.
+* **/tpadeny** - Denies a teleport request.
+***
