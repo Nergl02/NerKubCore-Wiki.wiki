@@ -2,7 +2,7 @@
 * [Home](https://github.com/Nergl02/NerKubCore-Wiki/wiki)
 
 **Commands**
-* [Default Commands]()
+* [Default Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Commands#default-commands)
 
 **Permissions**
 * [Admin Permissions](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Permissions#admin-permissions)
