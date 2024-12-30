@@ -5,6 +5,7 @@
 * [Default Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Commands#default-commands)
 
 **Permissions**
+* [Default Permissions](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Commands#default-permissions)
 * [Admin Permissions](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Permissions#admin-permissions)
 * [Utility Permissions](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Permissions#utility-permissions)
 * [Economy Permissions](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Permissions#economy-permissions)
