@@ -15,3 +15,8 @@
 * **nkc.tempban** - Allows to use tempban command.
 * **nkc.unban** - Allows to use unban command.
 ***
+### Teleport Permissions
+* **nkc.tp** - Allows use tp command.
+* **nkc.tp.other** - Allows to teleport to other players.
+* **nkc.tphere** - Allows to use tphere command.
+* **nkc.tpall** - Allows to use tpall command.
