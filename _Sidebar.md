@@ -1,6 +1,9 @@
 **about**
 * [Home](https://github.com/Nergl02/NerKubCore-Wiki/wiki)
 
+**Commands**
+* [Default Commands]()
+
 **Permissions**
 * [Admin Permissions](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Permissions#admin-permissions)
 * [Utility Permissions](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Permissions#utility-permissions)
