@@ -1,5 +1,5 @@
 ### Default Permissions:
-See the [Default Commands]() section to view all the commands players have by default.
+See the [Default Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Commands#default-commands) section to view all the commands players have by default.
 * **nkc.default** - This permission grants access to all basic player commands, such as /tpaccept, /tpdeny, /nkchelp, /bal, /pay, /report, etc.
 ***
 ### Admin Permissions:
