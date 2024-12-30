@@ -1,1 +1,5 @@
 ### Default Commands
+Players will have access to all these commands with the **nkc.default** permission:
+* **/nkchelp** - Displays a list of all available commands.
+* **/report [player] [reason]** - Using this command, you can report a player.
+* **/bal** - Displays your current account balance.
