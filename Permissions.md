@@ -2,6 +2,12 @@
 * **nkc.admin.bypass.[command]** - bypass all specified commands.
 * **nkc.admin** have access to all permissions below.
 ***
+### Utility Permissions
+* **nkc.heal** - Allows to use heal command.
+* **nkc.feed** - Allows to use feed command.
+* ***nkc.vanish** - Allows to use vanish command.
+* **nkc.invsee** - Allows to use invsee command.
+***
 ### Economy Permissions:
 * **nkc.eco** - Allows to use eco command
 * **nkc.balance.other** - Allows to see others players balance
@@ -20,3 +26,4 @@
 * **nkc.tp.other** - Allows to teleport to other players.
 * **nkc.tphere** - Allows to use tphere command.
 * **nkc.tpall** - Allows to use tpall command.
+***
