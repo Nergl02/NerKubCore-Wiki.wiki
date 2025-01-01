@@ -1,4 +1,4 @@
-Our plugin has its own **Economy System** implementing **Vault**.
+Our plugin has its own **Economy System** that implements **Vault**.
 
 ***
 You can edit the economy symbol in **config.yml** by searching for 'Economy'.
