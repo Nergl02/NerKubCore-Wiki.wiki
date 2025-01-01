@@ -3,7 +3,7 @@ Our plugin has its own **Economy System** implementing **Vault**.
 ***
 You can edit the economy symbol in **config.yml** by searching for 'Economy'.
 
-You can also change the singular or plural name of your economy currency.
+You can also change the singular or plural name of your economy currency in the **config.yml**.
 
 **Commands:**
 * /eco give [player] [amount] - Gives the player the specified amount of money.
