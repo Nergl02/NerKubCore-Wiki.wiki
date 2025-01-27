@@ -17,6 +17,11 @@
 **Economy**
 * [Economy](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Economy) 
 
+**VoteSystem**
+* Rewards
+* Cumulative Rewards
+* VoteParty
+
 **Placeholders**
 * [Economy](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Placeholders#economy)
 * [Player Statistics](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Placeholders#player-statistics)
