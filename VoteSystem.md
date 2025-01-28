@@ -35,8 +35,11 @@ rewards:
         amount: 3
       - material: IRON_SWORD
         name: "&6Vote VIP Sword"
-        enchantment: sharpness
-        level: 5
+        enchantments:
+          - type: SHARPNESS
+            level: 3
+          - type: UNBREAKING
+            level: 3
         amount: 1
     commands:
       - "give %player% coal 5"
