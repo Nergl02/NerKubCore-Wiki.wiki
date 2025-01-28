@@ -4,6 +4,8 @@ In this rewards.yml file, you can easily edit the rewards. You can also create n
 
 You can also add more items; just copy the part of the code related to items, and then you can start adding their own names using name: "". You can also add enchantments and specify their levels using level:.
 
+You can do the same with commands; simply add a new one. The placeholder %player% returns the nickname of the player who voted.
+
 ```
 rewards:
   default:
