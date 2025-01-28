@@ -1,5 +1,5 @@
 **Home**
-* [Home](https://github.com/Nergl02/NerKubCore-Wiki/wiki)
+* [CoreSystem](https://github.com/Nergl02/NerKubCore-Wiki/wiki)
 
 **Commands**
 * [Default Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Commands#default-commands)
