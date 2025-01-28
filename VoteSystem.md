@@ -50,7 +50,8 @@ rewards:
 ### Cumulative Rewards
 ***
 Cumulative rewards work in such a way that when a player reaches a specific number of votes, they receive a reward only once. They can never reach the same cumulative reward count again, as this number keeps increasing. In this section, you can set the desired number of votes required for a cumulative reward.
-You can add additional counts, items, their names, enchantments, etc., in the same way as with rewards.
+
+You can add additional counts, items, their names, enchantments, etc., in the same way as with **rewards**.
 ```
 cumulative_rewards:
   10:
