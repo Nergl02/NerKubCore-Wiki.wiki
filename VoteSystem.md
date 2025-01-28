@@ -42,3 +42,6 @@ rewards:
     player-message: "&dThank you for voting! You received 3 Diamonds, 1000$, and 5 XP levels!"
     broadcast-message: "&aPlayer &e%player% &ahas voted for our server! Do not forget to vote for us - use &e/vote&a."
 ```
+
+### Cumulative Rewards
+### VoteParty
