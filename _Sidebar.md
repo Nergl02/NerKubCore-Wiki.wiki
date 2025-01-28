@@ -1,4 +1,4 @@
-**about**
+**Home**
 * [Home](https://github.com/Nergl02/NerKubCore-Wiki/wiki)
 
 **Commands**
