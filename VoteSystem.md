@@ -1,6 +1,8 @@
 ### Rewards
 
-In this rewards.yml file, you can easily edit the rewards. You can also create new categories with their own permissions! Simply copy the VIP category and customize it to your needs..
+In this rewards.yml file, you can easily edit the rewards. You can also create new categories with their own permissions! Simply copy the VIP category and customize it to your needs.
+
+You can also add more items; just copy the part of the code related to items, and then you can start adding their own names using name: "". You can also add enchantments and specify their levels using level:.
 
 ```
 rewards:
