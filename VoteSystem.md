@@ -1,1 +1,35 @@
 ### Rewards
+`rewards:
+  default:
+    permission: "" # Leave empty, as this is the default category
+    coins: 500
+    xp: 3 # in Levels
+    items:
+      - material: DIAMOND
+        amount: 1
+      - material: IRON_SWORD
+        name: "&6Vote sword"
+        amount: 1
+      - material: IRON_INGOT
+        amount: 3
+    commands:
+      - "gmc %player%"
+    player-message: "&dThank you for voting! You received 1 Diamond, 500$, and 3 XP levels!"
+    broadcast-message: "&aPlayer &e%player% &ahas voted for our server! Do not forget to vote for us - use &e/vote&a."
+
+  vip:
+    permission: "nkc.vote.vip"
+    coins: 1000
+    xp: 5
+    items:
+      - material: DIAMOND
+        amount: 3
+      - material: IRON_SWORD
+        name: "&6Vote VIP Sword"
+        enchantment: sharpness
+        level: 5
+        amount: 1
+    commands:
+      - "give %player% coal 5"
+    player-message: "&dThank you for voting! You received 3 Diamonds, 1000$, and 5 XP levels!"
+    broadcast-message: "&aPlayer &e%player% &ahas voted for our server! Do not forget to vote for us - use &e/vote&a."`
