@@ -1,5 +1,6 @@
 ### Rewards
-`rewards:
+`
+rewards:
   default:
     permission: "" # Leave empty, as this is the default category
     coins: 500
@@ -32,4 +33,5 @@
     commands:
       - "give %player% coal 5"
     player-message: "&dThank you for voting! You received 3 Diamonds, 1000$, and 5 XP levels!"
-    broadcast-message: "&aPlayer &e%player% &ahas voted for our server! Do not forget to vote for us - use &e/vote&a."`
+    broadcast-message: "&aPlayer &e%player% &ahas voted for our server! Do not forget to vote for us - use &e/vote&a."
+`
