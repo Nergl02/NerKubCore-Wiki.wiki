@@ -49,6 +49,36 @@ rewards:
 
 ### Cumulative Rewards
 ***
-
+```
+cumulative_rewards:
+  10:
+    coins: 250
+    xp: 5
+    tokens: 5
+    items:
+      - material: STONE
+        amount: 12
+    commands:
+      - "give %player% bread 6"
+    player-message: "&dThank you, you have just reached the first milestone of 10 votes! You have recieved 250$, 5 XP Levels and 5 Tokens."
+    broadcast-message: "&aPlayer &e%player% &ahas just reached the first milestone of &e10&a! Do not forget to vote for us using &e/vote&a."
+  25:
+    coins: 750
+    xp: 7
+    tokens: 20
+    items:
+      - material: DIAMOND_PICKAXE
+        name: "&dENJOY!"
+        enchantments:
+          - type: EFFICIENCY
+            level: 3
+          - type: UNBREAKING
+            level: 3
+        amount: 1
+    commands:
+      - "give %player% bread 6"
+    player-message: "&dThank you, you have just reached the first milestone of &e25 votes&a! You have recieved &e750$&a, &e 8 XP &aLevels and &e20 Tokens."
+    broadcast-message: "&aPlayer &e%player% &ahas just reached the milestone of &e25&a! Do not forget to vote for us using &e/vote&a."
+```
 ### VoteParty
 ***
