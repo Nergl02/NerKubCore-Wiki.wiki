@@ -1,4 +1,7 @@
 ### Rewards
+
+In this rewards.yml file, you can easily edit the rewards. You can also create new categories with their own permissions! Simply copy the VIP category and customize it to your needs..
+
 ```
 rewards:
   default:
