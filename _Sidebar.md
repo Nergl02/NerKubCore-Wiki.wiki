@@ -18,7 +18,7 @@
 * [Economy](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Economy) 
 
 **VoteSystem**
-* Rewards
+* [Rewards](https://github.com/Nergl02/NerKubCore-Wiki/wiki/VoteSystem#rewards)
 * Cumulative Rewards
 * VoteParty
 
