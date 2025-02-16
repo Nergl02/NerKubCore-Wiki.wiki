@@ -14,10 +14,10 @@ Players will have access to all these commands with the **nkc.default** permissi
 * **/eco set [player] [amount]** -  Sets a player's balance to a specified amount.
 ***
 ### Punishments Commands
-* **/mute [player] [duration in minutes] [reason]**
-* **/unmute [player]**
-* **/kick [player] [reason]**
-* **/ban [player] [reason]**
-* **/tempban [player] [duration in minutes] [reason]**
-* **/unban [player]**
+* **/mute [player] [duration in minutes] [reason]** - Mutes a player for a specific duration (in minutes).
+* **/unmute [player]** – Unmutes a player.
+* **/kick [player] [reason]** – Kicks a player from the server.
+* **/ban [player] [reason]** – Bans a player permanently.
+* **/tempban [player] [duration in minutes] [reason]** – Temporarily bans a player (in minutes).
+* **/unban [player]** – Unbans a player.
 ***
