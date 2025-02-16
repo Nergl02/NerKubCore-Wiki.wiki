@@ -1,20 +1,29 @@
-### CoreSystem
-***
-The Core System plugin is a versatile solution for managing your server with custom features. It provides a fully integrated economic system and an advanced vote system, all while being compatible with popular tools such as Vault and NuVotifier. This plugin is ideal for servers seeking flexibility and customization in their core functionalities.
+# ⚙️ CoreSystem
+The **CoreSystem plugin** is a **powerful and flexible** solution for managing your server’s essential features. It includes a **fully integrated economy system, an advanced voting system, and seamless compatibility** with popular server tools like **Vault** and **NuVotifier**. CoreSystem provides the tools you need for a **customizable and efficient experience**.
 
-### Key Features
+## ✨ Key Features
 
-**Custom Economic System:**
+### 💰 Custom Economic System
+* **Seamless Vault integration** for compatibility with shops, banking, and other economy plugins.
+* **Player-to-player transactions**, payouts, and admin-controlled economy management.
+* **Configurable settings** for currency symbol
 
-Easy integration via Vault API.
-Supports player-to-player transactions, payouts, and other economic operations.
+### 🗳️ Advanced Vote System
+* **Integrated with NuVotifier** to reward players for voting.
+* **Customizable vote tracking & reward distribution** based on vote milestones.
+* **Supports PlaceholderAPI**, allowing vote stats to be displayed in chat, scoreboards, and menus.
 
-**Custom Vote System:**
+### 📌 Dependencies
+* [Vault](https://www.spigotmc.org/resources/vault.34315/) - Essential for the economy system and other plugin compatibility.
+* [NuVotifier](https://www.spigotmc.org/resources/nuvotifier.13449/) - Handles vote tracking and reward distribution.
+* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) - Enables placeholders for stats and customization.
 
-Works seamlessly with NuVotifier for vote rewards.
-Track votes and distribute rewards based on voting activity.
+### 📜 Why Choose CoreSystem?
+* **Fully customizable & easy to configure** - Adapt the plugin to your server’s needs.
+* **Compatible with major plugins** - Works smoothly with Vault, NuVotifier, and PlaceholderAPI.
+* **Lightweight & optimized** - Designed for performance and flexibility.
 
-### Dependencies
-* **Vault** - https://www.spigotmc.org/resources/vault.34315/
-* **NuVotifier** - https://www.spigotmc.org/resources/nuvotifier.13449/
-* **PlaceholderAPI** - https://www.spigotmc.org/resources/placeholderapi.6245/
+**Start using CoreSystem today and take your server management to the next level!**
+
+### 🔧 Need Help?
+* Check out our [Documentation](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Home/_edit#) for setup guides and advanced configurations.
