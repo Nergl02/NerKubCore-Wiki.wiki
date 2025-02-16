@@ -1,34 +1,34 @@
 ### Default Permissions:
 See the [Default Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Commands#default-commands) section to view all the commands players have by default.
-* **nkc.default** - This permission grants access to all basic player commands, such as /tpaccept, /tpdeny, /nkchelp, /bal, /pay, /report, etc.
+* **nerkubcore.default** - This permission grants access to all basic player commands, such as /tpaccept, /tpdeny, /nkchelp, /bal, /pay, /report, etc.
 ***
 ### Admin Permissions:
-* **nkc.admin.bypass.[command]** - bypass all specified commands.
-* **nkc.admin** have access to all permissions below.
+* **nerkubcore.admin.bypass.[command]** - bypass all specified commands.
+* **nerkubcore.admin** have access to all permissions below.
 ***
 ### Utility Permissions
-* **nkc.heal** - Allows to use heal command.
-* **nkc.heal.other** - Allows to heal other players.
-* **nkc.feed** - Allows to use feed command.
-* **nkc.feed.other** - Allows to feed other players.
-* **nkc.vanish** - Allows to use vanish command.
-* **nkc.invsee** - Allows to use invsee command.
+* **nerkubcore.utility.heal** - Allows to use heal command.
+* **nerkubcore.utility.heal.other** - Allows to heal other players.
+* **nerkubcore.utility.feed** - Allows to use feed command.
+* **nerkubcore.utility.feed.other** - Allows to feed other players.
+* **nerkubcore.utility.vanish** - Allows to use vanish command.
+* **nerkubcore.utility.invsee** - Allows to use invsee command.
 ***
 ### Economy Permissions:
-* **nkc.eco** - Allows to use eco command
-* **nkc.balance.other** - Allows to see others players balance
+* **nerkubcore.economy.eco** - Allows to use eco command
+* **nerkubcore.economy.balance.other** - Allows to see others players balance
 ***
 ### Punishments Permissions:
-* **nkc.mute** - Allows to use mute command.
-* **nkc.unmute** - Allows to use unmute command.
-* **nkc.kick** - Allows to use kick command.
-* **nkc.ban** - Allows to use ban command.
-* **nkc.tempban** - Allows to use tempban command.
-* **nkc.unban** - Allows to use unban command.
+* **nerkubcore.punishment.mute** - Allows to use mute command.
+* **nerkubcore.punishment.unmute** - Allows to use unmute command.
+* **nerkubcore.punishment.kick** - Allows to use kick command.
+* **nerkubcore.punishment.ban** - Allows to use ban command.
+* **nerkubcore.punishment.tempban** - Allows to use tempban command.
+* **nerkubcore.punishment.unban** - Allows to use unban command.
 ***
 ### Teleport Permissions
-* **nkc.tp** - Allows use tp command.
-* **nkc.tp.other** - Allows to teleport players to other players.
-* **nkc.tphere** - Allows to use tphere command.
-* **nkc.tpall** - Allows to use tpall command.
+* **nerkubcore.teleport.tp** - Allows use tp command.
+* **nerkubcore.teleport.tp.other** - Allows to teleport players to other players.
+* **nerkubcore.teleport.tphere** - Allows to use tphere command.
+* **nerkubcore.teleport.tpall** - Allows to use tpall command.
 ***
