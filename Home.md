@@ -27,3 +27,5 @@ The **CoreSystem plugin** is a **powerful and flexible** solution for managing y
 
 ### 🔧 Need Help?
 * Join our Discord for support and updates: [Discord Server](https://discord.gg/YXm26egK6g)
+
+🚀 **Start using CoreSystem today and take your server management to the next level!**
