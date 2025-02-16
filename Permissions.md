@@ -15,6 +15,7 @@ See the [Default Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Comma
 * **nerkubcore.utility.vanish** - Allows to use vanish command.
 * **nerkubcore.utility.invsee** - Allows to use invsee command.
 * **nerkubcore.utility.gamemodechange** - Allows to use gmc/gms/gmsp/gma command.
+* **nerkubcore.utility.weather** - Allows to use sun/rain/thunder command.
 ***
 ### Economy Permissions:
 * **nerkubcore.economy.eco** - Allows to use eco command
