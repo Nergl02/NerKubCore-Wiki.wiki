@@ -21,7 +21,7 @@ See the [Default Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Comma
 * **nerkubcore.economy.eco** - Allows to use eco command
 * **nerkubcore.economy.balance.other** - Allows to see others players balance
 ***
-### Punishments Permissions:
+### Punishment Permissions:
 * **nerkubcore.punishment.mute** - Allows to use mute command.
 * **nerkubcore.punishment.unmute** - Allows to use unmute command.
 * **nerkubcore.punishment.kick** - Allows to use kick command.
