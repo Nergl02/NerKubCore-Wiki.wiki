@@ -1,6 +1,7 @@
 ### Default Permissions:
 See the [Default Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Commands#default-commands) section to view all the commands players have by default.
 * **nerkubcore.default** - This permission grants access to all basic player commands, such as /tpaccept, /tpdeny, /nkchelp, /bal, /pay, /report, etc.
+* **nerkubcore.reload** - Allow to use reload command.
 ***
 ### Admin Permissions:
 * **nerkubcore.admin.bypass.[command]** - bypass all specified commands.
