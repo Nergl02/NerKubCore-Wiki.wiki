@@ -13,6 +13,7 @@ See the [Default Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Comma
 * **nerkubcore.utility.feed.other** - Allows to feed other players.
 * **nerkubcore.utility.vanish** - Allows to use vanish command.
 * **nerkubcore.utility.invsee** - Allows to use invsee command.
+* **nerkubcore.utility.gamemodechange** - Allows to use gmc/gms/gmsp/gma command.
 ***
 ### Economy Permissions:
 * **nerkubcore.economy.eco** - Allows to use eco command
