@@ -2,7 +2,6 @@
 * [CoreSystem](https://github.com/Nergl02/NerKubCore-Wiki/wiki)
 
 **Commands**
-* [Default Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Commands#default-commands)
 * [Economy Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Commands#economy-commands)
 * [Punishments Commands](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Commands#punishments-commands)
 
