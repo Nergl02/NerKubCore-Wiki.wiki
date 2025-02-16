@@ -7,6 +7,11 @@ Players will have access to all these commands with the **nkc.default** permissi
 * **/tpadeny** - Denies a teleport request.
 ***
 ### Economy Commands
+* **/bal** – Displays your current balance.
+* **/pay [player] [amount]** – Sends money to another player.
+* **/eco give [player] [amount]** – Adds money to a player’s balance.
+* **/eco take [player] [amount]** – Removes money from a player’s balance.
+* **/eco set [player] [amount]** -  Sets a player's balance to a specified amount.
 ***
 ### Punishments Commands
 * **/mute [player] [duration in minutes] [reason]**
