@@ -26,4 +26,4 @@ The **CoreSystem plugin** is a **powerful and flexible** solution for managing y
 **Start using CoreSystem today and take your server management to the next level!**
 
 ### 🔧 Need Help?
-* Check out our [Documentation](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Home/_edit#) for setup guides and advanced configurations.
+* Check out our [Documentation](https://github.com/Nergl02/NerKubCore-Wiki/wiki/Home/) for setup guides and advanced configurations.
